@@ -88,6 +88,7 @@ export const stamps = [
   { key: "dev", label: "dev", glyph: "devto", stock: "teal", plate: "terracotta", href: "https://dev.to/khaledsaeed18", title: "dev / khaledsaeed18", alt: "DEV: khaledsaeed18" },
   { key: "instagram", label: "instagram", glyph: "instagram", stock: "bone", plate: "teal", href: "https://www.instagram.com/khaledd.saeed", title: "instagram / khaledd.saeed", alt: "Instagram: khaledd.saeed" },
   { key: "discord", label: "discord", glyph: "discord", stock: "stone", plate: "terracotta", href: "https://discord.com/users/1496301841774805004", title: "discord / khaledsaeed18", alt: "Discord: khaledsaeed18" },
+  { key: "linktree", label: "linktree", glyph: "linktree", stock: "terracotta", plate: "teal", href: "https://linktr.ee/KhaledSaeed18", title: "linktree / KhaledSaeed18", alt: "Linktree: KhaledSaeed18" },
 ]
 
 // The source's back room. The bytes

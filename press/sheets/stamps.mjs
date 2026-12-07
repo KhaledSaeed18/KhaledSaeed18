@@ -258,6 +258,10 @@ const PARTS = {
     [".g-face", "", "transform:rotate(-8deg)"],
     [".g-eyes", "", "transform:scaleY(.4)"],
   ],
+  linktree: [
+    [".g-crown", "", "transform:translateY(-1.25px)"],
+    [".g-boughs", "", "transform:translateY(.75px)"],
+  ],
 }
 
 function motionCss(name, index, o, scale) {

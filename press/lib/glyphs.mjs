@@ -28,6 +28,9 @@ export const GLYPHS = {
   discord:
     `<g class="g-face"><path d="M8.5 5.5 L9.5 7 H14.5 L15.5 5.5 L19 6.75 L21 15.5 L17 18.5 L15.75 16.5 H8.25 L7 18.5 L3 15.5 L5 6.75 Z"/>` +
     `<g class="g-eyes">${dot(8.5, 11, 2)}${dot(13.5, 11, 2)}</g></g>`,
+  linktree:
+    `<path class="g-crown" d="M6.75 8.5 L12 3.25 L17.25 8.5"/><path d="M3.75 11.75 H20.25"/>` +
+    `<path class="g-boughs" d="M6.75 18.5 L10 15.25 M17.25 18.5 L14 15.25"/><path d="M12 14.75 V20.75"/>`,
   mail:
     `<g class="g-letter" data-rest="hidden"><rect x="7" y="1.5" width="10" height="6"/><path d="M9.5 4.5 H14.5"/></g>` +
     `<rect x="3.75" y="6.75" width="16.5" height="11.5"/><path class="g-flap" d="M3.75 6.75 L12 12.5 L20.25 6.75"/>`,
