@@ -1,5 +1,5 @@
-// What the README says. Identity, stack and principles are the site's own
-// (khaledsaeed.tech: lib/site.ts and lib/content/profile.ts), copied here so
+// What the README says. Identity and links are the site's own
+// (khaledsaeed.tech: lib/site.ts), copied here so
 // the press runs without the site; README-only copy sits beside them with a
 // pointer to where the site sets the same idea. House rules: sentence case,
 // no em dashes, no emoji.
@@ -18,8 +18,6 @@ export const identity = {
   headline: ["Khaled Saeed", "builds software that", "explains itself."],
   // .github/assets/readme-header.png
   focus: "interfaces / backends / developer tools",
-  // lib/site.ts profileUpdatedAt: the datasheet's revision, the same on the site and here
-  revised: "2026-10-28",
   // the GitHub bio, corrected in proof in the README
   bio: "I tell computers what to do and sometimes they listen!",
 }
@@ -32,44 +30,6 @@ export const about = {
     "TypeScript is my common language across web, backend, mobile and desktop. When a tool belongs on my Mac, I write it in Swift; on Linux, in Rust. I am completing an M.S. in Computer Engineering at the Lebanese International University, and going deeper into AI and machine learning.",
   ],
 }
-
-// lib/content/profile.ts: stack, in pin order
-export const stack = [
-  { layer: "Interface", items: ["React", "Next.js", "TanStack", "Tailwind CSS", "shadcn/ui", "Vite", "Redux", "Zustand", "Jotai", "React Hook Form", "Motion"] },
-  { layer: "Services", items: ["Node.js", "NestJS", "Express", "Hono", "FastAPI", "Bun", "Django", "GraphQL", "Apollo", "WebSockets", "BullMQ", "Zod", "Pydantic", "OpenAPI", "JWT", "Clerk", "Resend"] },
-  { layer: "Native", items: ["Swift", "SwiftUI", "Rust", "React Native", "Electron", "Expo", "Flutter", "Riverpod", "GNOME"] },
-  { layer: "Data", items: ["PostgreSQL", "Prisma", "MongoDB", "SQLite", "MySQL", "Redis", "Mongoose", "TypeORM", "SQLAlchemy", "Neon", "Supabase", "Payload CMS"] },
-  { layer: "Tooling", items: ["TypeScript", "Go", "Python", "Docker", "GitHub Actions", "JavaScript", "Dart", "C", "Git", "pnpm", "Turborepo"] },
-  { layer: "Intelligence", items: ["AI SDK", "Claude Code", "Transformers.js", "Hugging Face", "Claude", "OpenAI", "Gemini", "Mistral", "Qwen", "Ollama", "LangChain", "n8n", "GitHub Copilot", "Codex", "Cursor"] },
-  { layer: "Platform", items: ["Linux", "Vercel", "Cloudflare", "AWS", "Google Cloud", "Coolify", "Traefik", "Nginx", "Render", "Sentry", "PostHog", "Grafana", "Datadog"] },
-  { layer: "Quality", items: ["Vitest", "Playwright", "Jest", "MSW", "ESLint", "Prettier", "Biome", "Husky"] },
-]
-
-// components/home/datasheet.tsx
-export const datasheet = {
-  title: "The stack, pin by pin.",
-  lede: "TypeScript end to end, Swift when it belongs on the Mac, and whatever the problem actually needs underneath.",
-}
-
-// lib/content/profile.ts: principles, the datasheet's features
-export const principles = [
-  {
-    title: "Make the wrong thing unrepresentable",
-    body: "If a bug can be prevented by the schema, the type system or the database, it should never reach a code review.",
-  },
-  {
-    title: "Boring infrastructure, sharp edges",
-    body: "Pick proven tools for the foundation so the time goes into the details people actually touch.",
-  },
-  {
-    title: "Legible software",
-    body: "Tools should explain themselves: why a process would not die, why a Mac is awake, why a token is unsafe.",
-  },
-  {
-    title: "Ship, then keep it working",
-    body: "CI, security scanning and invariants you can run matter as much as the first release.",
-  },
-]
 
 // components/home/contact-sheet.tsx
 export const contact = {
